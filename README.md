@@ -6,7 +6,7 @@ Cybersecurity student at ICT University Yaoundé. Founder of [DevSafe](https://d
 
 **Languages:** Rust, Dart, TypeScript/JavaScript, Python, C/C++
 **Frameworks:** Flutter, SvelteKit
-**Backend and infra:** Supabase, PostgreSQL, Firebase, Render, Vercel, Linux
+**Backend and infra:** Axum, Supabase, PostgreSQL, Firebase, Render, Vercel, Linux
 **Security:** Web application pentesting, CTFs (TryHackMe, Hack The Box), OWASP Top 10
 
 ## Projects
