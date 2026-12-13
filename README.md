@@ -25,8 +25,8 @@ Cybersecurity student at ICT University Yaoundé. Founder of [DevSafe](https://d
 
 - 1st place, e-GovA Hackathon 2026
 - 1st place, Digital Strike 6H Hackathon
-- 2rd place, GBV MTN Hackathon
-- 2nd place, DevFest Yaounde 2026 Pitch(Yaounde ImpactHub)
+- 2nd place, GBV MTN Hackathon
+- 2nd place, DevFest Yaoundé 2026 Pitch(Yaoundé ImpactHub)
 - 3rd place, ICT for Africa Tech Innovation Challenge 2026
 - 3rd place, Red Shielders Africa Cloud Breach CTF
 - Top Projects, PROMOTE 2026
